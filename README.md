@@ -27,7 +27,7 @@ O ecossistema **Pilgrim E-commerce** opera 24/7 em infraestrutura real com ambie
 | Ação Rápida | Acesso Direto | Descrição |
 | :--- | :--- | :--- |
 | 💻 **1. Abrir CMS Demo** | [**Acessar CMS Demo (Login 1 clique como Convidado) ↗**](https://pilgrim-cms-demo.marcospalinces.workers.dev) | Autentica em 1 clique no perfil `DEMO_VIEWER` (`org-demo`), sem expor credenciais no bundle frontend. |
-| 📱 **2. Baixar APK Demo** | [**Download `Pilgrim Demo` (`demoRelease` APK) ↗**](TODO_APK_DEMO_URL) <!-- TODO_APK_DEMO_URL: substituir pela URL da GitHub Release do APK demoRelease --> | Flavors independentes (`com.composestore.app.demo`) apontando exclusivamente para a API Demo. |
+| 📱 **2. Baixar APK Demo** | [**Download Direto `Pilgrim Demo` (`app-demo-release.apk` • ~15 MB) ↓**](https://raw.githubusercontent.com/MarcosPALinces/ComposeStore-Kit-Preview/main/APK-Preview/app-demo-release.apk) | Download imediato (`com.composestore.app.demo`) conectado à API Demo. *Build pré-Play Store ainda sem assinatura oficial da conta de desenvolvedor — autorize fontes desconhecidas no Android.* |
 | 🌐 **3. Testar App no Navegador** | [**Abrir Emulador Web Sob Demanda ↗**](TODO_EMULATOR_URL) <!-- TODO_EMULATOR_URL: substituir pela URL do emulador web (Appetize/ similar) --> | Teste interativo do aplicativo Android direto pelo navegador, sem precisar instalar o APK. |
 | 🩺 **4. Status da API Demo** | [**Consultar Healthcheck `/health` (JSON) ↗**](https://api-demo.135-148-205-131.sslip.io/health) | Validação em tempo real da API Spring Boot + conexão ativa com o PostgreSQL da Demo. |
 
