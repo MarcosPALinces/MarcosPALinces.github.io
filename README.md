@@ -1,7 +1,7 @@
 <div align="center">
 
 # Olá, sou o Marcos Linces 👋
-### **Android & Fullstack Systems Engineer • Linces Dev Studio**
+### **Android & Fullstack Systems Engineer • Linces Dev Estúdio de Aplicações**
 
 [![Portfólio Interativo](https://img.shields.io/badge/🚀_ACESSAR_MEU_PORTFÓLIO_INTERATIVO-10B981?style=for-the-badge&logo=googlechrome&logoColor=051B11)](https://marcospalinces.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-paulo-augsten-linces-4b6889153/)
@@ -22,7 +22,7 @@ Não veja apenas código estático — explore os ecossistemas em execução! Me
 
 ## 🧪 Testar Ecossistema ao Vivo (Demo para Recrutadores)
 
-O ecossistema **Pilgrim / ComposeStore** opera 24/7 em infraestrutura real com ambiente **Sandbox/Demo 100% isolado da Produção** para avaliação técnica imediata:
+O ecossistema **Pilgrim E-commerce** opera 24/7 em infraestrutura real com ambiente **Sandbox/Demo 100% isolado da Produção** para avaliação técnica imediata:
 
 | Ação Rápida | Acesso Direto | Descrição |
 | :--- | :--- | :--- |
@@ -36,7 +36,7 @@ O ecossistema **Pilgrim / ComposeStore** opera 24/7 em infraestrutura real com a
 - **Cloudflare R2 Separado & Bloqueio de Upload Binário:** Em Produção, o CMS realiza upload direto para um bucket dedicado no **Cloudflare R2** (API compatível com S3) + backups criptografados a cada 6h. Na Demo (`APP_DEMO_MODE=true`), a API bloqueia uploads externos (`403 Forbidden`) e serve uma **Galeria Curada** em alta resolução para segurança e controle estrito de custos.
 - **Auto-Healing Horário (`@Scheduled`):** Um job agendado na API Demo restaura automaticamente o catálogo padrão de tecnologia, banners e cupons a cada **1 hora cheia**, mantendo o ambiente sempre limpo após testes de visitantes (rota desativada por política `fail-closed` em Produção).
 
-### 🗺️ Roadmap do Ecossistema Pilgrim / ComposeStore
+### 🗺️ Roadmap do Ecossistema Pilgrim E-commerce
 - **`v1.0 Live` (Atual):** Infraestrutura 24/7 em produção (Docker + Coolify, PostgreSQL, Cloudflare Workers & R2, GitHub Actions CI/CD → GHCR), CMS *Pilgrim App Studio* (Server-Driven UI + OMS) e App Android Offline-First com flavors `prod` e `demo` isolados.
 - **`v1.1 Pagamentos, Frete & Google Auth`:** Integração final homologada com Mercado Pago (PIX dinâmico + Cartão tokenizado client-side), cotação logística de frete/CEP e Google Sign-In em produção.
 - **`v1.2 E-commerce Web`:** Loja Web com SSR/ISR em **Next.js / React** consumindo a mesma API monolito multi-canal + nova aba *Pilgrim Web Studio* no CMS.
@@ -44,7 +44,7 @@ O ecossistema **Pilgrim / ComposeStore** opera 24/7 em infraestrutura real com a
 ---
 
 ### 📂 Destaques dos Projetos
-* **📱 Pilgrim / ComposeStore E-commerce Omnichannel:** App Android 100% Jetpack Compose + Room (Offline-First) sincronizado com painel administrativo Web CMS (React 19 / Next.js Architecture + Cloudflare Workers), API Spring Boot 3 (OMS), PostgreSQL e Cloudflare R2.
+* **📱 Pilgrim E-commerce Omnichannel:** App Android 100% Jetpack Compose + Room (Offline-First) sincronizado com painel administrativo Web CMS (React 19 / Next.js Architecture + Cloudflare Workers), API Spring Boot 3 (OMS), PostgreSQL e Cloudflare R2.
 * **🏢 DataMobile Enterprise (Antes vs. Depois):** Refatoração profunda de sistema legado (Java/XML) para Material Design 3, integrando biometria facial local com **ONNX Runtime (Edge AI)** operando 100% offline.
 
 ---
