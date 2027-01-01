@@ -687,7 +687,7 @@
 
             .layer-tabs {
                 display: grid;
-                grid-template-columns: repeat(4, 1fr);
+                grid-template-columns: repeat(5, 1fr);
                 gap: 10px;
                 margin-bottom: 22px;
             }
@@ -1306,6 +1306,9 @@
                 .layer-tabs {
                     grid-template-columns: repeat(2, 1fr);
                 }
+                .layer-tabs .layer-tab:last-child:nth-child(odd) {
+                    grid-column: 1 / -1;
+                }
                 .specs-strip,
                 .videos-grid-3,
                 .gov-roadmap-grid,
@@ -1742,14 +1745,14 @@
                         <strong>Kotlin e Jetpack Compose</strong>
                         e modernizo sistemas em
                         <strong>Java/XML</strong>
-                        . Também cuido da API, do painel web e da publicação em produção.
+                        . Também construo a API, o painel web, a loja desktop e a publicação em produção.
                     </p>
                     <p class="hero-subcopy lang-en">
                         I build apps with
                         <strong>Kotlin and Jetpack Compose</strong>
                         and modernize
                         <strong>Java/XML</strong>
-                        systems. I also build the API and web dashboard and manage production releases.
+                        systems. I also build the API, web dashboard, desktop store, and production releases.
                     </p>
                     <div class="hero-actions">
                         <a class="pill-btn pill-btn-white" href="#live-sandbox">
@@ -1814,7 +1817,7 @@
                         </defs>
                         <path fill="url(#kt)" d="M2 2h20L12 12l10 10H2V2z"></path>
                     </svg>
-                    Kotlin 2.0+
+                    Kotlin 2.3
                 </span>
                 <span class="stack-chip">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -1843,7 +1846,7 @@
                             d="M21.4 4.2c-.6 1.5-1.4 2.7-2.4 3.7C17 6 14.4 5 11.6 5 6.3 5 2 9.3 2 14.6c0 2.2.8 4.3 2.1 5.9l.5.5c2 1.8 4.6 2.8 7.4 2.8 5.8 0 10.6-4.7 10.6-10.6 0-3.1-.5-6.2-1.2-9zM7.7 19.3a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2zm11.2-5.6c-1.8 2.4-5.7 3.1-9.2 3.1-.7 0-1.4-.1-1.9-.2 3.4-1.3 6.6-3.7 8.4-6.7-2.2 2.4-5.7 4.4-9.3 5.2-.3-.8-.4-1.6-.4-2.5 0-3.4 2.8-6.2 6.2-6.2 2.4 0 4.5 1.4 5.5 3.4.9 1.3 1.2 2.7.7 3.9z"
                         ></path>
                     </svg>
-                    Spring Boot 3
+                    Spring Boot 4
                 </span>
                 <span class="stack-chip">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -1885,7 +1888,7 @@
                             <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)"></ellipse>
                         </g>
                     </svg>
-                    React 19 / Next.js
+                    React 19 / Vite
                 </span>
                 <span class="stack-chip">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -1911,13 +1914,14 @@
                         <h2 class="section-h2">Pilgrim E-commerce</h2>
                     </div>
                     <p class="section-desc lang-pt">
-                        Criei um app Android de compras e um painel web para quem administra a loja. O lojista
-                        pode mudar a vitrine, acompanhar pedidos e conferir o estoque sem depender de um
-                        desenvolvedor.
+                        Criei um app Android de compras, uma loja web e um painel único para administrar tudo. O
+                        lojista muda a vitrine, ajusta o visual da loja, acompanha pedidos e confere o estoque
+                        sem depender de um desenvolvedor.
                     </p>
                     <p class="section-desc lang-en">
-                        I built an Android shopping app and a web dashboard. Merchants can update the
-                        storefront, track orders and check stock without asking a developer.
+                        I built an Android shopping app, a web store, and a unified dashboard to run both.
+                        Merchants update the storefront, customize the store theme, track orders, and check
+                        stock without asking a developer.
                     </p>
                 </div>
 
@@ -2038,6 +2042,172 @@
                         </a>
                     </div>
                 </div>
+
+                <details class="tech-details">
+                    <summary>
+                        <span class="lang-pt">Ver demonstração em movimento — GIFs do ecossistema Pilgrim e telas em destaque</span>
+                        <span class="lang-en">View interactive visual showcase — Pilgrim ecosystem GIFs &amp; highlight screens</span>
+                    </summary>
+                    <p>
+                        <span class="lang-pt">
+                            Prévia rápida em GIFs (ambiente de demonstração) do <strong>App Estúdio</strong>,
+                            <strong>Web Estúdio</strong>, operação completa e <strong>Loja Web</strong>. Clique em
+                            qualquer mídia para ampliar em tela cheia.
+                        </span>
+                        <span class="lang-en">
+                            Quick animated preview (demo environment) of <strong>App Studio</strong>,
+                            <strong>Web Studio</strong>, backoffice operations and the <strong>Web Store</strong>.
+                            Click any item to view fullscreen.
+                        </span>
+                    </p>
+                    <div class="screens-grid-2">
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/01-pilgrim-ecossistema-multicanal.gif"
+                                    alt="Pilgrim — Crie uma vez. Publique em qualquer lugar (CMS Dual-Studio + App + Web)"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">01 // Ecossistema Multicanal (App + Web)</h4>
+                                <h4 class="lang-en">01 // Omnichannel Ecosystem (App + Web)</h4>
+                                <p class="lang-pt">Pilgrim — Crie uma vez. Publique em qualquer lugar.</p>
+                                <p class="lang-en">Pilgrim — Create once. Publish anywhere.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/02-pilgrim-web-estudio-temas-tempo-real.gif"
+                                    alt="Pilgrim Web Estúdio — Temas Dark/Light em tempo real e preview responsivo"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">02 // Web Estúdio — Dark &amp; Light em Tempo Real</h4>
+                                <h4 class="lang-en">02 // Web Studio — Live Dark &amp; Light Themes</h4>
+                                <p class="lang-pt">Pilgrim — Do conteúdo à experiência.</p>
+                                <p class="lang-en">Pilgrim — From content to experience.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/03-pilgrim-app-estudio-mobile-sdui.gif"
+                                    alt="Pilgrim App Estúdio — Server-Driven UI para Android com prévia ao vivo"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">03 // App Estúdio — SDUI Mobile &amp; Live Sync</h4>
+                                <h4 class="lang-en">03 // App Studio — Mobile SDUI &amp; Live Sync</h4>
+                                <p class="lang-pt">Pilgrim — Seu conteúdo em movimento.</p>
+                                <p class="lang-en">Pilgrim — Your content in motion.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/04-pilgrim-operacao-e-loja-completa.gif"
+                                    alt="Pilgrim — Operação ERP/WMS, Multi-Gateway e Checkout completo"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">04 // Operação Completa &amp; Checkout Web</h4>
+                                <h4 class="lang-en">04 // End-to-End Operations &amp; Web Checkout</h4>
+                                <p class="lang-pt">Pilgrim — Uma plataforma. Múltiplos destinos.</p>
+                                <p class="lang-en">Pilgrim — One platform. Multiple destinations.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="screens-grid-2">
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/web-estudio-dark-light.png"
+                                    alt="Pilgrim Web Estúdio — Troca instantânea de paleta Dark para Light Clean"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Web Estúdio — Tema Light Clean ao vivo</h4>
+                                <h4 class="lang-en">Web Studio — Live Light Clean Theme</h4>
+                                <p class="lang-pt">Paletas curadas e cores HEX aplicadas instantaneamente no canvas desktop.</p>
+                                <p class="lang-en">Curated palettes and HEX tokens previewed live on the desktop canvas.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/loja-web-home-hero.png"
+                                    alt="Pilgrim Web Store — Vitrine desktop com carrossel Hero e menu Priority+"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Pilgrim Web Store — Vitrine &amp; Menu Priority+</h4>
+                                <h4 class="lang-en">Pilgrim Web Store — Storefront &amp; Priority+ Nav</h4>
+                                <p class="lang-pt">Loja web conectada em tempo real ao canal WEB da API Pilgrim.</p>
+                                <p class="lang-en">Desktop storefront synced in real time with the Pilgrim WEB API channel.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/loja-web-detalhe-produto.png"
+                                    alt="Pilgrim Web Store — Página de produto com PIX 10% OFF, 12x e frete Correios"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Produto — PIX 10% OFF &amp; Frete Correios</h4>
+                                <h4 class="lang-en">Product Page — PIX 10% OFF &amp; Shipping Quote</h4>
+                                <p class="lang-pt">Cálculo dinâmico por CEP, parcelamento em 12x e controle de estoque.</p>
+                                <p class="lang-en">Live postal-code shipping quote, 12x installments and real-time stock.</p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/cms-estoque-kardex.png"
+                                    alt="Pilgrim CMS — Gestão de Estoque, Kardex e planilhas Excel .XLSX"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Gestão de Estoque &amp; Kardex (WMS Excel)</h4>
+                                <h4 class="lang-en">Inventory &amp; Kardex Ledger (Excel WMS)</h4>
+                                <p class="lang-pt">Controle de saldos, margem, alertas de ruptura e importação/exportação .XLSX.</p>
+                                <p class="lang-en">Stock balances, margin tracking, rupture alerts and .XLSX import/export.</p>
+                            </div>
+                        </div>
+                    </div>
+                </details>
                 <!-- Ative após publicar os três MP4 em assets/videos/. -->
                 <!--
 <div class="videos-header">
@@ -2113,14 +2283,30 @@
                     <button
                         type="button"
                         class="layer-tab"
-                        onclick="switchLayer('panel-cms', this)"
+                        onclick="switchLayer('panel-web', this)"
                         id="tab-1"
+                        role="tab"
+                        aria-controls="panel-web"
+                        aria-selected="false"
+                        tabindex="-1"
+                    >
+                        <span class="layer-tab-num">02</span>
+                        <span class="layer-tab-name">
+                            <span class="lang-pt">E-commerce Web</span>
+                            <span class="lang-en">Web storefront</span>
+                        </span>
+                    </button>
+                    <button
+                        type="button"
+                        class="layer-tab"
+                        onclick="switchLayer('panel-cms', this)"
+                        id="tab-2"
                         role="tab"
                         aria-controls="panel-cms"
                         aria-selected="false"
                         tabindex="-1"
                     >
-                        <span class="layer-tab-num">02</span>
+                        <span class="layer-tab-num">03</span>
                         <span class="layer-tab-name">
                             <span class="lang-pt">Painel da loja</span>
                             <span class="lang-en">Store dashboard</span>
@@ -2130,13 +2316,13 @@
                         type="button"
                         class="layer-tab"
                         onclick="switchLayer('panel-api', this)"
-                        id="tab-2"
+                        id="tab-3"
                         role="tab"
                         aria-controls="panel-api"
                         aria-selected="false"
                         tabindex="-1"
                     >
-                        <span class="layer-tab-num">03</span>
+                        <span class="layer-tab-num">04</span>
                         <span class="layer-tab-name">
                             <span class="lang-pt">API e infraestrutura</span>
                             <span class="lang-en">API and hosting</span>
@@ -2146,13 +2332,13 @@
                         type="button"
                         class="layer-tab"
                         onclick="switchLayer('panel-agentic', this)"
-                        id="tab-3"
+                        id="tab-4"
                         role="tab"
                         aria-controls="panel-agentic"
                         aria-selected="false"
                         tabindex="-1"
                     >
-                        <span class="layer-tab-num">04</span>
+                        <span class="layer-tab-num">05</span>
                         <span class="layer-tab-name">
                             <span class="lang-pt">Desenvolvimento</span>
                             <span class="lang-en">Development</span>
@@ -2300,7 +2486,230 @@
                     </div>
                 </div>
 
-                <div id="panel-cms" class="layer-panel" role="tabpanel" aria-labelledby="tab-1">
+                <div id="panel-web" class="layer-panel" role="tabpanel" aria-labelledby="tab-1">
+                    <div class="noir-card layer-brief">
+                        <h3>
+                            <span class="lang-pt">Loja web desktop e Pilgrim Web Estúdio</span>
+                            <span class="lang-en">Desktop web store &amp; Pilgrim Web Studio</span>
+                        </h3>
+                        <p class="lang-pt">
+                            A mesma base que alimenta o app Android entrega uma loja desktop completa. No
+                            <strong>Pilgrim Web Estúdio</strong>, o lojista alterna entre tema escuro e claro,
+                            personaliza as cores da marca, organiza o menu de departamentos e vê como a loja
+                            fica no computador, tablet ou celular antes de publicar.
+                        </p>
+                        <p class="lang-en">
+                            The same backend powering the Android app serves a full desktop store. Inside
+                            <strong>Pilgrim Web Studio</strong>, merchants switch between dark and light themes,
+                            adjust brand colors, organize departments, and preview desktop, tablet, and mobile
+                            layouts before publishing.
+                        </p>
+                    </div>
+                    <details class="tech-details">
+                        <summary>
+                            <span class="lang-pt">Ver detalhes técnicos e arquitetura</span>
+                            <span class="lang-en">View technical &amp; architecture details</span>
+                        </summary>
+                        <p>
+                            <span class="lang-pt">
+                                Construída em React 19, TypeScript, Vite 8, Tailwind CSS 4 e React Router 7, a
+                                loja web consome o canal isolado <code>channel=WEB</code> da API
+                                (<code>/api/v1/home/layout</code> e <code>/api/v1/storefront/config</code>). O
+                                tema visual é injetado dinamicamente via CSS Variables sem redeploy, com menu
+                                superior <strong>Priority+</strong>, carrosséis sem salto de layout e checkout
+                                integrado a frete Correios (PAC/SEDEX), cupons e PIX.
+                            </span>
+                            <span class="lang-en">
+                                Built with React 19, TypeScript, Vite 8, Tailwind CSS 4, and React Router 7, the
+                                web storefront consumes the isolated <code>channel=WEB</code> API endpoints
+                                (<code>/api/v1/home/layout</code> and <code>/api/v1/storefront/config</code>).
+                                Visual themes are injected dynamically via CSS Variables with zero redeploy,
+                                paired with a <strong>Priority+</strong> department bar, layout-stable carousels,
+                                and a full checkout with shipping quotes, coupons, and PIX.
+                            </span>
+                        </p>
+                        <div class="specs-strip">
+                            <div class="noir-card spec-cell">
+                                <h4 class="lang-pt">Web Estúdio &amp; Temas Dark/Light</h4>
+                                <h4 class="lang-en">Web Studio &amp; Live Dark/Light Themes</h4>
+                                <p class="lang-pt">
+                                    4 paletas curadas + seletores HEX com prévia ao vivo em 1440px, 768px e
+                                    mobile, blocos SDUI duplicáveis e canal Web independente do App Android.
+                                </p>
+                                <p class="lang-en">
+                                    4 curated palettes plus custom HEX pickers with live 1440px, 768px, and
+                                    mobile previews, duplicable SDUI blocks, and an isolated Web channel.
+                                </p>
+                            </div>
+                            <div class="noir-card spec-cell">
+                                <h4 class="lang-pt">Menu Priority+ &amp; Mega-Menu</h4>
+                                <h4 class="lang-en">Priority+ Nav &amp; Mega-Menu</h4>
+                                <p class="lang-pt">
+                                    Departamentos em destaque configurados em 1 clique no CMS, movendo itens
+                                    excedentes para uma seta suspensa responsiva sem cortes horizontais.
+                                </p>
+                                <p class="lang-en">
+                                    1-click featured departments managed from the CMS, automatically moving
+                                    overflow items into a responsive dropdown without clipping.
+                                </p>
+                            </div>
+                            <div class="noir-card spec-cell">
+                                <h4 class="lang-pt">Jornada de Conversão Completa</h4>
+                                <h4 class="lang-en">End-to-End Conversion Flow</h4>
+                                <p class="lang-pt">
+                                    Catálogo filtrável, página de produto com desconto PIX (10% OFF) e 12x,
+                                    carrinho lateral (Drawer), cupom <code>BEMVINDO10</code> e cotação Correios.
+                                </p>
+                                <p class="lang-en">
+                                    Filterable catalog, product page with 10% PIX discount and 12x installments,
+                                    slide-over cart drawer, promo coupons, and real-time shipping quotes.
+                                </p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <div class="screens-grid-2">
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/02-pilgrim-web-estudio-temas-tempo-real.gif"
+                                    alt="Pilgrim Web Estúdio — Personalização de temas Dark/Light e blocos em tempo real"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Pilgrim Web Estúdio em ação</h4>
+                                <h4 class="lang-en">Pilgrim Web Studio in action</h4>
+                                <p class="lang-pt">
+                                    Troca instantânea Dark → Light, paletas HEX, preview responsivo e editor de
+                                    blocos.
+                                </p>
+                                <p class="lang-en">
+                                    Instant Dark-to-Light switch, HEX palettes, responsive preview, and block
+                                    editor.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box" style="height: auto; aspect-ratio: 16 / 9; padding: 4px;">
+                                <img
+                                    src="assets/pilgrim-demo/04-pilgrim-operacao-e-loja-completa.gif"
+                                    alt="Pilgrim Web Store — Fluxo completo da gestão ao checkout desktop"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Loja Web — Da vitrine ao checkout</h4>
+                                <h4 class="lang-en">Web Store — From storefront to checkout</h4>
+                                <p class="lang-pt">
+                                    Mega-Menu, vitrine de ofertas, carrinho lateral e checkout com frete e PIX.
+                                </p>
+                                <p class="lang-en">
+                                    Mega-Menu, deals carousel, slide-over cart, and checkout with shipping and
+                                    PIX.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="screens-grid-2">
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/web-estudio-dark-light.png"
+                                    alt="Pilgrim Web Estúdio — Prévia ao vivo do tema Light Clean"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Temas Dark &amp; Light ao vivo</h4>
+                                <h4 class="lang-en">Live Dark &amp; Light themes</h4>
+                                <p class="lang-pt">
+                                    Identidade visual da loja desktop aplicada em 1 clique direto no canvas do CMS.
+                                </p>
+                                <p class="lang-en">
+                                    Desktop storefront branding applied in 1 click directly inside the CMS canvas.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/web-estudio-categorias-megamenu.png"
+                                    alt="Pilgrim Web Estúdio — Gestão de departamentos e prévia do Mega-Menu Desktop"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Gestor de Mega-Menu Desktop</h4>
+                                <h4 class="lang-en">Desktop Mega-Menu manager</h4>
+                                <p class="lang-pt">
+                                    Seleção em 1 clique dos departamentos em destaque na barra superior da loja.
+                                </p>
+                                <p class="lang-en">
+                                    1-click selection of featured departments displayed in the store top bar.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/loja-web-home-hero.png"
+                                    alt="Pilgrim Web Store — Home desktop com carrossel Hero e menu Priority+"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Vitrine Desktop — Pilgrim Store</h4>
+                                <h4 class="lang-en">Desktop Storefront — Pilgrim Store</h4>
+                                <p class="lang-pt">
+                                    Carrossel widescreen, barra de anúncios, selos de confiança e menu Priority+.
+                                </p>
+                                <p class="lang-en">
+                                    Widescreen hero carousel, announcement bar, trust strip, and Priority+ nav.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="noir-card screen-card">
+                            <div class="screen-media-box">
+                                <img
+                                    src="assets/pilgrim-demo/loja-web-checkout.png"
+                                    alt="Pilgrim Web Store — Checkout com cotação Correios, cupom e PIX 10% OFF"
+                                    loading="lazy"
+                                    tabindex="0"
+                                    role="button"
+                                />
+                            </div>
+                            <div class="screen-caption">
+                                <h4 class="lang-pt">Checkout com Correios e PIX</h4>
+                                <h4 class="lang-en">Checkout with shipping &amp; PIX</h4>
+                                <p class="lang-pt">
+                                    Cálculo de frete por CEP, cupom promocional e pagamento via PIX, Cartão ou
+                                    Boleto.
+                                </p>
+                                <p class="lang-en">
+                                    Postal-code shipping quote, promo coupons, and PIX, Card, or Boleto payment.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="panel-cms" class="layer-panel" role="tabpanel" aria-labelledby="tab-2">
                     <div class="noir-card layer-brief">
                         <h3>
                             <span class="lang-pt">Da edição à prévia no celular</span>
@@ -2322,14 +2731,16 @@
                         </summary>
                         <p>
                             <span class="lang-pt">
-                                O painel em React 19, Next.js e TypeScript roda no Cloudflare Workers. O app
-                                interpreta os selos (badgeText) e formatos de seção (HERO_FULL, TALL, STANDARD)
-                                definidos no painel.
+                                O painel em React 19, TypeScript, Vite 8 e Tailwind CSS 4 roda no Cloudflare
+                                Workers com dois estúdios dedicados (App Estúdio e Web Estúdio). O app interpreta
+                                os selos (badgeText) e formatos de seção (HERO_FULL, TALL, STANDARD) definidos no
+                                painel.
                             </span>
                             <span class="lang-en">
-                                The React 19, Next.js and TypeScript dashboard runs on Cloudflare Workers. The
-                                app reads badges (badgeText) and section layouts (HERO_FULL, TALL, STANDARD)
-                                from the dashboard.
+                                The React 19, TypeScript, Vite 8, and Tailwind CSS 4 dashboard runs on Cloudflare
+                                Workers with two dedicated studios (App Studio and Web Studio). The app reads
+                                badges (badgeText) and section layouts (HERO_FULL, TALL, STANDARD) from the
+                                dashboard.
                             </span>
                         </p>
                         <div class="specs-strip">
@@ -2492,7 +2903,7 @@
                     </div>
                 </div>
 
-                <div id="panel-api" class="layer-panel" role="tabpanel" aria-labelledby="tab-2">
+                <div id="panel-api" class="layer-panel" role="tabpanel" aria-labelledby="tab-3">
                     <div class="noir-card layer-brief">
                         <h3>
                             <span class="lang-pt">Estoque atualizado a cada pedido</span>
@@ -2514,16 +2925,20 @@
                         </summary>
                         <p>
                             <span class="lang-pt">
-                                A API REST em Spring Boot 3 usa PostgreSQL 16 com Flyway e isolamento por loja.
-                                O Traefik gerencia HTTPS no Coolify. O R2 usa a API S3 e o servidor valida
-                                uploads multipart. A vitrine web planejada usará SSR/ISR com Next.js sobre a
-                                mesma API.
+                                A API REST em Spring Boot 4 (Kotlin 2.3) usa PostgreSQL 16 com Flyway, suporte
+                                multi-canal (<code>APP</code> e <code>WEB</code>) e isolamento por loja
+                                (multi-tenant). Integra Mercado Pago (PIX, cartão e webhooks), cotação de frete
+                                Correios (PAC/SEDEX) e importação/exportação de estoque em Excel
+                                (<code>.xlsx</code> via Apache POI), validada por <strong>78 testes de integração</strong>
+                                em 20 suítes JUnit 5.
                             </span>
                             <span class="lang-en">
-                                The Spring Boot 3 REST API uses PostgreSQL 16 with Flyway and tenant isolation.
-                                Traefik manages HTTPS in Coolify. R2 uses the S3 API and the server validates
-                                multipart uploads. The planned Next.js storefront will use SSR/ISR with the same
-                                API.
+                                The Spring Boot 4 (Kotlin 2.3) REST API uses PostgreSQL 16 with Flyway,
+                                multi-channel support (<code>APP</code> and <code>WEB</code>), and tenant
+                                isolation. It integrates Mercado Pago (PIX, cards, and webhooks), postal-code
+                                shipping quotes (PAC/SEDEX), and Excel inventory sheets (<code>.xlsx</code> via
+                                Apache POI), verified by <strong>78 integration tests</strong> across 20 JUnit 5
+                                suites.
                             </span>
                         </p>
                         <div class="specs-strip">
@@ -2556,12 +2971,14 @@
                                 <h4 class="lang-pt">CI/CD GitHub Actions → GHCR → Coolify</h4>
                                 <h4 class="lang-en">GitHub Actions → GHCR → Coolify CI/CD</h4>
                                 <p class="lang-pt">
-                                    Pipeline automatizado que valida testes JUnit + Flyway fora da VPS, publica
-                                    a imagem Docker no GHCR e aciona webhooks autenticados para Produção e Demo.
+                                    Pipeline automatizado executando 78 testes de integração (JUnit 5 + Flyway)
+                                    fora da VPS, publicando a imagem Docker no GHCR e acionando deploy autenticado
+                                    para Produção e Demo.
                                 </p>
                                 <p class="lang-en">
-                                    Automated pipeline running JUnit + Flyway tests off-VPS, pushing Docker
-                                    images to GHCR, and triggering authenticated Coolify deploy webhooks.
+                                    Automated pipeline running 78 integration tests (JUnit 5 + Flyway) off-VPS,
+                                    pushing Docker images to GHCR, and triggering authenticated deploys to
+                                    Production and Demo.
                                 </p>
                             </div>
                         </div>
@@ -2654,7 +3071,7 @@
                             <div class="screen-media-box">
                                 <img
                                     src="assets/ImagensAPIBucketAWS.png"
-                                    alt="Integração Spring Boot 3 + Protocolo S3 (R2) + Contratos"
+                                    alt="Integração Spring Boot 4 + Protocolo S3 (R2) + Contratos"
                                     loading="lazy"
                                     tabindex="0"
                                     role="button"
@@ -2674,7 +3091,7 @@
                     </div>
                 </div>
 
-                <div id="panel-agentic" class="layer-panel" role="tabpanel" aria-labelledby="tab-3">
+                <div id="panel-agentic" class="layer-panel" role="tabpanel" aria-labelledby="tab-4">
                     <div class="noir-card layer-brief">
                         <h3>
                             <span class="lang-pt">Mudanças coordenadas entre app e painel</span>
@@ -2840,30 +3257,32 @@
                                 </p>
                                 <p class="lang-en">Android app, dashboard and API running around the clock.</p>
                             </div>
-                            <div class="roadmap-node">
+                            <div class="roadmap-node live">
                                 <span class="roadmap-ver">
-                                    <span class="lang-pt">v1.1 • Em validação</span>
-                                    <span class="lang-en">v1.1 • In testing</span>
+                                    <span class="lang-pt">v1.1 • Implementada</span>
+                                    <span class="lang-en">v1.1 • Implemented</span>
                                 </span>
                                 <p class="lang-pt">
-                                    Pix e cartão via Mercado Pago, cálculo de frete por CEP e login com Google.
+                                    Pix e cartão via Mercado Pago, cálculo de frete Correios por CEP e planilhas
+                                    Excel de estoque.
                                 </p>
                                 <p class="lang-en">
-                                    Pix and card payments via Mercado Pago, shipping quotes by postal code and
-                                    Google sign-in.
+                                    Pix and card payments via Mercado Pago, postal-code shipping quotes, and Excel
+                                    inventory spreadsheets.
                                 </p>
                             </div>
-                            <div class="roadmap-node">
+                            <div class="roadmap-node live">
                                 <span class="roadmap-ver">
-                                    <span class="lang-pt">v1.2 • Planejada</span>
-                                    <span class="lang-en">v1.2 • Planned</span>
+                                    <span class="lang-pt">v1.2 • Pronta para publicação</span>
+                                    <span class="lang-en">v1.2 • Ready to deploy</span>
                                 </span>
                                 <p class="lang-pt">
-                                    Loja na web ligada ao mesmo catálogo e editor Web Studio no painel.
+                                    Loja web desktop ligada ao mesmo catálogo e editor Pilgrim Web Estúdio com
+                                    temas claro e escuro em tempo real.
                                 </p>
                                 <p class="lang-en">
-                                    A web store sharing the same catalog and a Web Studio editor in the
-                                    dashboard.
+                                    Desktop web storefront sharing the same catalog and Pilgrim Web Studio with
+                                    live dark and light themes.
                                 </p>
                             </div>
                         </div>
@@ -3165,15 +3584,15 @@
                                 <span class="lang-en">Tools and practices</span>
                             </summary>
                             <div class="mono-tags">
-                                <span class="mono-tag hi">Spring Boot 3</span>
-                                <span class="mono-tag hi">Kotlin Server</span>
-                                <span class="mono-tag">Java 21</span>
-                                <span class="mono-tag hi">Spring Data JPA</span>
+                                <span class="mono-tag hi">Spring Boot 4</span>
+                                <span class="mono-tag hi">Kotlin 2.3 Server</span>
                                 <span class="mono-tag hi">PostgreSQL 16 / Flyway</span>
-                                <span class="mono-tag">Batch Dirty Checking</span>
-                                <span class="mono-tag">OMS State Machine</span>
+                                <span class="mono-tag hi">78 Testes Integrados (JUnit 5)</span>
+                                <span class="mono-tag">Spring Data JPA</span>
+                                <span class="mono-tag">Multi-Tenant &amp; Multi-Canal</span>
+                                <span class="mono-tag">Mercado Pago &amp; Correios</span>
+                                <span class="mono-tag">Excel (.XLSX) Apache POI</span>
                                 <span class="mono-tag">JWT RBAC &amp; ETag</span>
-                                <span class="mono-tag">Postman Contracts</span>
                             </div>
                         </details>
                     </div>
@@ -3238,15 +3657,16 @@
                                 <span class="bento-domain">04</span>
                             </div>
                             <h3>
-                                <span class="lang-pt">Painéis web</span>
-                                <span class="lang-en">Web dashboards</span>
+                                <span class="lang-pt">Interfaces e lojas web</span>
+                                <span class="lang-en">Web interfaces &amp; storefronts</span>
                             </h3>
                             <p class="lang-pt">
-                                Dou às equipes comerciais controle sobre vitrines, campanhas e indicadores de
-                                vendas.
+                                Construo painéis de gestão e lojas web responsivas conectadas em tempo real ao
+                                mesmo sistema do aplicativo.
                             </p>
                             <p class="lang-en">
-                                I give store teams control over storefronts, campaigns and sales reports.
+                                I build management dashboards and responsive web storefronts connected in real
+                                time to the same mobile backend.
                             </p>
                         </div>
                         <details class="tool-list">
@@ -3255,14 +3675,15 @@
                                 <span class="lang-en">Tools and practices</span>
                             </summary>
                             <div class="mono-tags">
-                                <span class="mono-tag hi">React 19 / Next.js</span>
+                                <span class="mono-tag hi">React 19</span>
                                 <span class="mono-tag hi">TypeScript</span>
-                                <span class="mono-tag hi">Tailwind CSS</span>
-                                <span class="mono-tag">Cloudflare Edge</span>
+                                <span class="mono-tag hi">Vite 8</span>
+                                <span class="mono-tag hi">Tailwind CSS 4</span>
+                                <span class="mono-tag">React Router 7</span>
                                 <span class="mono-tag hi">@dnd-kit (Drag &amp; Drop)</span>
-                                <span class="mono-tag">Executive BI Charts</span>
-                                <span class="mono-tag">Live Mobile Simulator</span>
-                                <span class="mono-tag">Vite</span>
+                                <span class="mono-tag">Design Systems (Dark/Light)</span>
+                                <span class="mono-tag">Web Storefront &amp; Mega-Menu</span>
+                                <span class="mono-tag">Cloudflare Workers</span>
                             </div>
                         </details>
                     </div>
@@ -3506,7 +3927,8 @@
             document.querySelector(".layer-tabs").addEventListener("keydown", (event) => {
                 const tabs = Array.from(document.querySelectorAll(".layer-tab"));
                 const i = tabs.indexOf(event.target);
-                const index = { ArrowLeft: (i + 3) % 4, ArrowRight: (i + 1) % 4, Home: 0, End: 3 }[event.key];
+                const n = tabs.length;
+                const index = { ArrowLeft: (i + n - 1) % n, ArrowRight: (i + 1) % n, Home: 0, End: n - 1 }[event.key];
                 if (index === undefined) return;
                 event.preventDefault();
                 tabs[index].focus();
